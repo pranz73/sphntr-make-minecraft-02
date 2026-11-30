@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Songspire — a voxel world that is an instrument</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 30%, #bfeaff, #4fb4ef 70%);
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  noscript {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font: 600 18px system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Songspire: a side-view voxel mountain where every block rings a note. Mine the eight glowing Sky Notes in order to wake the Spire."></canvas>
+<noscript>Songspire needs JavaScript enabled.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
